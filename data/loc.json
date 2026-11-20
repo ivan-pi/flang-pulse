@@ -995,7 +995,28 @@
       "nyi": 811,
       "tests": 5473,
       "test_runs": 10686
+    },
+    {
+      "date": "2026-11-20",
+      "head_sha": "2012344e5da8e03ea4b8283ecd6fad6e13f09d64",
+      "collected_at": "2026-11-20T06:15:29.176899+00:00",
+      "files": 5722,
+      "code": 512570,
+      "comment": 235527,
+      "blank": 85021,
+      "by_language": {
+        "C++": 281084,
+        "Fortran 90": 133516,
+        "C/C++ Header": 58830,
+        "CMake": 4391,
+        "Fortran 77": 1366,
+        "Python": 942,
+        "Other": 32441
+      },
+      "nyi": 823,
+      "tests": 5514,
+      "test_runs": 10793
     }
   ],
-  "updated_at": "2026-11-13T06:14:54.085778+00:00"
+  "updated_at": "2026-11-20T06:15:29.176899+00:00"
 }

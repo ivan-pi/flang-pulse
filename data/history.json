@@ -383,6 +383,14 @@
           "merged_prs": 6366,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 180,
+          "closed_issues": 214,
+          "open_prs": 257,
+          "merged_prs": 6412,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -689,6 +697,14 @@
           "merged_prs": 7,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 144,
+          "closed_issues": 831,
+          "open_prs": 0,
+          "merged_prs": 7,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -995,6 +1011,14 @@
           "merged_prs": 5,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 81,
+          "closed_issues": 544,
+          "open_prs": 0,
+          "merged_prs": 5,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -1301,6 +1325,14 @@
           "merged_prs": 2224,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 142,
+          "closed_issues": 462,
+          "open_prs": 109,
+          "merged_prs": 2244,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -1607,6 +1639,14 @@
           "merged_prs": 630,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 33,
+          "closed_issues": 87,
+          "open_prs": 43,
+          "merged_prs": 633,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -1913,6 +1953,14 @@
           "merged_prs": 340,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 39,
+          "closed_issues": 165,
+          "open_prs": 3,
+          "merged_prs": 340,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -2219,6 +2267,14 @@
           "merged_prs": 349,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 1,
+          "closed_issues": 0,
+          "open_prs": 23,
+          "merged_prs": 351,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -2525,6 +2581,14 @@
           "merged_prs": 86,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 353,
+          "closed_issues": 858,
+          "open_prs": 6,
+          "merged_prs": 87,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -2831,6 +2895,14 @@
           "merged_prs": 883,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 4,
+          "closed_issues": 5,
+          "open_prs": 33,
+          "merged_prs": 886,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -3137,6 +3209,14 @@
           "merged_prs": 1084,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 30,
+          "closed_issues": 49,
+          "open_prs": 95,
+          "merged_prs": 1119,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -3443,6 +3523,14 @@
           "merged_prs": 4,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 0,
+          "closed_issues": 3,
+          "open_prs": 0,
+          "merged_prs": 4,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -3749,6 +3837,14 @@
           "merged_prs": 530,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 0,
+          "closed_issues": 0,
+          "open_prs": 17,
+          "merged_prs": 532,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
@@ -4055,10 +4151,18 @@
           "merged_prs": 358,
           "date": "2026-11-13",
           "collected_at": "2026-11-13T06:12:14.859458+00:00"
+        },
+        {
+          "open_issues": 19,
+          "closed_issues": 14,
+          "open_prs": 23,
+          "merged_prs": 359,
+          "date": "2026-11-20",
+          "collected_at": "2026-11-20T06:13:03.713307+00:00"
         }
       ],
       "backfilled": true
     }
   },
-  "updated_at": "2026-11-13T06:12:14.859458+00:00"
+  "updated_at": "2026-11-20T06:13:03.713307+00:00"
 }
