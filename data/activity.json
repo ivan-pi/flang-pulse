@@ -4,8 +4,8 @@
     "flang",
     "flang-rt"
   ],
-  "head_sha": "555ed01ab2f190b1db1502cad2d44d808f298224",
-  "updated_at": "2026-11-27T06:15:27.981353+00:00",
+  "head_sha": "8c28b1a63e5c8e63a18457b5c112d72b96162011",
+  "updated_at": "2026-12-04T06:14:39.315305+00:00",
   "months": [
     {
       "commits": 108,
@@ -424,16 +424,16 @@
       "net": 46841
     },
     {
-      "commits": 199,
-      "insertions": 42953,
-      "deletions": 11407,
-      "files": 1165,
+      "commits": 205,
+      "insertions": 44637,
+      "deletions": 11611,
+      "files": 1195,
       "by_path": {
         "flang": {
-          "commits": 193,
-          "insertions": 42222,
-          "deletions": 11154,
-          "files": 1121
+          "commits": 199,
+          "insertions": 43906,
+          "deletions": 11358,
+          "files": 1151
         },
         "flang-rt": {
           "commits": 14,
@@ -442,19 +442,45 @@
           "files": 44
         }
       },
-      "active_rolling": 139,
+      "active_rolling": 140,
       "month": "2026-11",
-      "authors": 73,
-      "new_authors": 13,
-      "churn": 54360,
-      "net": 31546
+      "authors": 74,
+      "new_authors": 14,
+      "churn": 56248,
+      "net": 33026
+    },
+    {
+      "commits": 27,
+      "insertions": 3791,
+      "deletions": 539,
+      "files": 110,
+      "by_path": {
+        "flang": {
+          "commits": 22,
+          "insertions": 3410,
+          "deletions": 499,
+          "files": 98
+        },
+        "flang-rt": {
+          "commits": 5,
+          "insertions": 381,
+          "deletions": 40,
+          "files": 12
+        }
+      },
+      "active_rolling": 122,
+      "month": "2026-12",
+      "authors": 19,
+      "new_authors": 2,
+      "churn": 4330,
+      "net": 3252
     }
   ],
   "totals": {
-    "commits": 3284,
-    "authors": 285,
+    "commits": 3317,
+    "authors": 288,
     "first_commit": "2025-07-15",
-    "last_commit": "2026-11-26"
+    "last_commit": "2026-12-04"
   },
   "since_commit": "3623fe6"
 }
