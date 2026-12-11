@@ -4,8 +4,8 @@
     "flang",
     "flang-rt"
   ],
-  "head_sha": "8c28b1a63e5c8e63a18457b5c112d72b96162011",
-  "updated_at": "2026-12-04T06:14:39.315305+00:00",
+  "head_sha": "34d1b656818b9faf40dabcd2360434319b057a06",
+  "updated_at": "2026-12-11T22:56:53.289077+00:00",
   "months": [
     {
       "commits": 108,
@@ -450,37 +450,37 @@
       "net": 33026
     },
     {
-      "commits": 27,
-      "insertions": 3791,
-      "deletions": 539,
-      "files": 110,
+      "commits": 108,
+      "insertions": 17309,
+      "deletions": 3087,
+      "files": 656,
       "by_path": {
         "flang": {
-          "commits": 22,
-          "insertions": 3410,
-          "deletions": 499,
-          "files": 98
+          "commits": 100,
+          "insertions": 16437,
+          "deletions": 2981,
+          "files": 631
         },
         "flang-rt": {
-          "commits": 5,
-          "insertions": 381,
-          "deletions": 40,
-          "files": 12
+          "commits": 10,
+          "insertions": 872,
+          "deletions": 106,
+          "files": 25
         }
       },
-      "active_rolling": 122,
+      "active_rolling": 130,
       "month": "2026-12",
-      "authors": 19,
-      "new_authors": 2,
-      "churn": 4330,
-      "net": 3252
+      "authors": 50,
+      "new_authors": 6,
+      "churn": 20396,
+      "net": 14222
     }
   ],
   "totals": {
-    "commits": 3317,
-    "authors": 288,
+    "commits": 3398,
+    "authors": 292,
     "first_commit": "2025-07-15",
-    "last_commit": "2026-12-04"
+    "last_commit": "2026-12-11"
   },
   "since_commit": "3623fe6"
 }
